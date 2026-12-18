@@ -28,15 +28,48 @@
   "inLanguage": "ja",
   "url": "https://futaritabiapp.github.io/myfamily/",
   "image": "https://futaritabiapp.github.io/myfamily/img/og.png",
-  "offers": {
-   "@type": "Offer",
-   "price": "0",
-   "priceCurrency": "JPY"
-  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "無料（家族アルバム全体で写真・動画300件まで）",
+    "price": "0",
+    "priceCurrency": "JPY"
+   },
+   {
+    "@type": "Offer",
+    "name": "まいふぁみりー Plus 月額",
+    "price": "200",
+    "priceCurrency": "JPY"
+   },
+   {
+    "@type": "Offer",
+    "name": "まいふぁみりー Plus 年額",
+    "price": "1500",
+    "priceCurrency": "JPY"
+   }
+  ],
   "publisher": {
    "@type": "Organization",
    "name": "まいふぁみりーチーム"
-  }
+  },
+  "screenshot": [
+   "https://futaritabiapp.github.io/myfamily/img/shot1.jpg",
+   "https://futaritabiapp.github.io/myfamily/img/shot2.jpg",
+   "https://futaritabiapp.github.io/myfamily/img/shot3.jpg",
+   "https://futaritabiapp.github.io/myfamily/img/shot4.jpg"
+  ],
+  "featureList": [
+   "招待した家族だけで写真・動画を共有",
+   "写真はアルバムを作った人の iCloud に保存",
+   "いいね・コメント",
+   "子どもごとの成長記録と月齢表示",
+   "成長のスライドショー",
+   "きょうだい比較（同じ月齢の写真を並べる）",
+   "今月・半年・今年のベストショット",
+   "コラージュ・印刷",
+   "iPad・iPhone のフォトフレーム",
+   "家族ごとの役割（写真を追加・管理する人／写真を楽しむ人）"
+  ]
  },
  {
   "@context": "https://schema.org",
@@ -88,6 +121,46 @@
     "acceptedAnswer": {
      "@type": "Answer",
      "text": "本アプリが写真アプリの写真を消したり変えたりすることはありません。"
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "夫婦ふたりとも写真を追加できますか？",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "はい。夫婦ふたりとも「写真を追加・管理する人」にすると、どちらの iPhone からも写真・動画を追加できます。役割はあとから変えられます。"
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "スマホに慣れていないおじいちゃん・おばあちゃんでも使えますか？",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "「写真を楽しむ人」にすると、写真の追加や削除のボタンが出ないので、見る・いいね・コメントだけを気軽に楽しめます。iPhone か iPad（iOS 18 以上）が必要です。"
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "きょうだいの成長を比べられますか？",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "はい。「思い出」タブの「きょうだい比較」で、ふたりの同じ月齢のころの写真を横に並べて見られます。「成長のスライドを見る」では、月齢といっしょに成長を順番に振り返れます。"
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "iPad をデジタルフォトフレームとして使えますか？",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "はい。フォトフレーム機能で、家族の写真を iPad や iPhone の画面に次々と表示できます。家族が追加した新しい写真も、再生の途中で出てきます。"
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "広告はありますか？",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "広告はありません。利用状況の分析（アクセス解析）や外部の AI サービスも使っていません。"
     }
    }
   ]
@@ -168,6 +241,28 @@
   </section>
 
   <section class="section">
+    <h2>こんなご家族に</h2>
+    <p class="sub">ふだんの写真を、家族だけで、無理なく残したい方に。</p>
+    <div class="cards">
+      <div class="card"><h3>夫婦で子どもの写真をまとめたい</h3><p>それぞれの iPhone にばらばらに残る写真を、ひとつの家族アルバムに集められます。</p></div>
+      <div class="card"><h3>祖父母に孫の写真を届けたい</h3><p>LINE で送るたびに流れてしまう写真も、アルバムならいつでも見返せます。いいねやコメントで返事も届きます。</p></div>
+      <div class="card"><h3>赤ちゃんの成長を残したい</h3><p>月齢つきの成長のスライドや、きょうだいを同じ月齢で比べる画面で、成長を振り返れます。</p></div>
+      <div class="card"><h3>写真を家族の外に出したくない</h3><p>招待した家族だけが見られます。運営者のサーバーはなく、顔や表情の分析も端末の中だけで行います。</p></div>
+      <div class="card"><h3>使っていない iPad を活かしたい</h3><p>家族の写真が流れるフォトフレームにして、リビングや実家に置けます。</p></div>
+      <div class="card"><h3>費用をおさえて始めたい</h3><p>機能はすべて無料。300 件を超えたら、家族のだれか 1 人が月額200円（年額1,500円）の Plus に加入すれば、家族全員で使えます。</p></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>使い方ガイド</h2>
+    <ul>
+      <li><a href="guide-grandparents.html">離れて暮らすおじいちゃん・おばあちゃんと子どもの写真を共有する方法</a></li>
+      <li><a href="guide-growth.html">赤ちゃん・子どもの成長記録を写真で残すコツ</a></li>
+      <li><a href="guide-photoframe.html">iPad をデジタルフォトフレームにする方法</a></li>
+    </ul>
+  </section>
+
+  <section class="section">
     <h2>料金</h2>
     <p class="sub">機能はすべて無料で使えます。違いは、家族アルバムに登録できる写真・動画の件数だけです。</p>
     <div class="plans">
@@ -185,12 +280,18 @@
     <details><summary>iCloud の容量は必要ですか？</summary><p>写真・動画の登録には、アルバムを作った人の iCloud の空き容量が必要です。まいふぁみりー Plus に加入しても、iCloud の容量は増えません。</p></details>
     <details><summary>Android でも使えますか？</summary><p>いいえ。iPhone・iPad（iOS 18 以上）で使えます。招待できるのも、iPhone・iPad を使っている家族です。</p></details>
     <details><summary>写真アプリの写真が消えたり変わったりしませんか？</summary><p>本アプリが写真アプリの写真を消したり変えたりすることはありません。</p></details>
+    <details><summary>夫婦ふたりとも写真を追加できますか？</summary><p>はい。夫婦ふたりとも「写真を追加・管理する人」にすると、どちらの iPhone からも写真・動画を追加できます。役割はあとから変えられます。</p></details>
+    <details><summary>スマホに慣れていないおじいちゃん・おばあちゃんでも使えますか？</summary><p>「写真を楽しむ人」にすると、写真の追加や削除のボタンが出ないので、見る・いいね・コメントだけを気軽に楽しめます。iPhone か iPad（iOS 18 以上）が必要です。</p></details>
+    <details><summary>きょうだいの成長を比べられますか？</summary><p>はい。「思い出」タブの「きょうだい比較」で、ふたりの同じ月齢のころの写真を横に並べて見られます。「成長のスライドを見る」では、月齢といっしょに成長を順番に振り返れます。</p></details>
+    <details><summary>iPad をデジタルフォトフレームとして使えますか？</summary><p>はい。フォトフレーム機能で、家族の写真を iPad や iPhone の画面に次々と表示できます。家族が追加した新しい写真も、再生の途中で出てきます。</p></details>
+    <details><summary>広告はありますか？</summary><p>広告はありません。利用状況の分析（アクセス解析）や外部の AI サービスも使っていません。</p></details>
     <p class="note">ほかの質問は<a href="support.html">サポート</a>をご覧ください。</p>
   </section>
 </main>
 
 <footer>
   <nav><a href="./">紹介</a><a href="support.html">サポート・お問い合わせ</a><a href="privacy.html">プライバシーポリシー</a><a href="terms.html">利用規約</a></nav>
+  <p>姉妹アプリ：<a href="https://futaritabiapp.github.io/futatabi/">ふたたび</a>（カップル・夫婦で使う旅行記録アプリ）</p>
   <div>© 2026 まいふぁみりー</div>
 </footer>
 </body>
